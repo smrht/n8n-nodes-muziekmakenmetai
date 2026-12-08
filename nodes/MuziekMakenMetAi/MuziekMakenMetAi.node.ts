@@ -231,7 +231,7 @@ export class MuziekMakenMetAi implements INodeType {
 								description: 'More adventurous version of Music V2',
 							},
 						],
-						default: 'music-v1',
+						default: 'music-v2',
 						description: 'Every model costs 1 credit per generation',
 					},
 					{
@@ -445,7 +445,7 @@ async function createGeneration(context: IExecuteFunctions, itemIndex: number): 
 		}
 
 		const body: IDataObject = {
-			model: additional.model ?? 'music-v1',
+			model: additional.model ?? 'music-v2',
 			prompt,
 		};
 
